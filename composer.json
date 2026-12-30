@@ -1,0 +1,25 @@
+{
+    "name": "mailvetted/mailvetted-php",
+    "description": "Official PHP client for the Mailvetted email verification API: verify addresses, bulk lists, find emails.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["email verification", "email validation", "email verifier", "bounce", "catch-all", "disposable email", "email finder", "mailvetted"],
+    "homepage": "https://mailvetted.com/api",
+    "support": {
+        "docs": "https://mailvetted.com/docs/api",
+        "issues": "https://github.com/mailvetted/mailvetted-php/issues",
+        "source": "https://github.com/mailvetted/mailvetted-php"
+    },
+    "authors": [{"name": "Mailvetted", "email": "support@mailvetted.com", "homepage": "https://mailvetted.com"}],
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {"Mailvetted\\": "src/"}
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
