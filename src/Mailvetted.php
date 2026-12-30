@@ -24,7 +24,7 @@ use Mailvetted\Exception\RateLimitException;
  */
 final class Mailvetted
 {
-    public const VERSION = '0.1.0';
+    public const VERSION = '0.1.1';
     public const BATCH_MAX = 500;
 
     private string $apiKey;
@@ -295,11 +295,9 @@ final class Mailvetted
         $raw = curl_exec($ch);
         if ($raw === false) {
             $msg = curl_error($ch);
-            curl_close($ch);
             throw new ConnectionException('Could not reach the API: ' . $msg);
         }
         $status = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
-        curl_close($ch);
         return [$status, $respHeaders, (string) $raw];
     }
 }
